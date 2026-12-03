@@ -1,0 +1,82 @@
+@use "../../styles/variables" as *;
+
+.news-cta-light {
+  // Tylko wzorek pattern, brak ciemnego tła
+  background-image: url("/primary-pattern.svg");
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+
+  padding: 3.2rem 0 4rem 0;
+
+  @media (min-width: 1024px) {
+    padding: 8.8rem 0 10rem 0;
+  }
+
+  h2 {
+    max-width: 30rem;
+  }
+
+  @media (min-width: 1024px) {
+    h2 {
+      max-width: 60rem;
+      text-align: left;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      text-align: left;
+    }
+  }
+
+  &__left {
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      width: auto;
+      flex: 0 1 auto;
+    }
+  }
+
+  &__right {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+
+    @media (min-width: 1024px) {
+      width: auto;
+      max-width: 45rem;
+      align-items: flex-start;
+      flex: 0 1 auto;
+    }
+  }
+
+  &__text {
+    font-size: 1.6rem;
+    line-height: 160%;
+    margin-top: 1.6rem;
+    margin-bottom: 2.8rem;
+    text-align: center;
+    color: $secondary;
+
+    @media (min-width: 1024px) {
+      font-size: 2rem;
+      line-height: 140%;
+      margin-top: 0;
+      margin-bottom: 4rem;
+      text-align: left;
+      color: $secondary;
+    }
+  }
+}

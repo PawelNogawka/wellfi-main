@@ -1,0 +1,48 @@
+@use "../../styles/variables" as *;
+
+.contact-page {
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    padding-top: 12rem; // Zwiększony padding górny na telefonie
+    padding-bottom: 0;
+    margin-bottom: 6rem; // Margines dolny na telefonie
+
+    // Nagłówek (h1 / komponent) wyśrodkowany na telefonie
+    > *:first-child {
+      text-align: center;
+      width: 100%;
+    }
+
+    .contact-page__text {
+      text-align: center;
+      color: $secondary;
+      font-size: 1.6rem;
+      line-height: 160%;
+    }
+
+    @media (min-width: 999px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 4rem;
+      padding-top: 20rem; // Zwiększony padding górny na komputerze do 20rem
+      margin-bottom: 10rem; // Margines dolny na komputerze
+
+      // Nagłówek od 999px wyrównany do lewej
+      > *:first-child {
+        max-width: 50%;
+        text-align: left;
+      }
+
+      .contact-page__text {
+        text-align: right;
+        max-width: 40rem;
+        font-size: 2rem;
+        line-height: 140%;
+      }
+    }
+  }
+}

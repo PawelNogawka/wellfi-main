@@ -1,0 +1,50 @@
+@use "../../styles/variables" as *;
+
+.shared-banner {
+  width: 100%;
+
+  // Tło z obrazkiem oraz nałożoną warstwą kolorystyczną (#342924 o kryciu 74%)
+  background-image: linear-gradient(
+      rgba(52, 41, 36, 0.74), 
+      rgba(52, 41, 36, 0.74)
+    ), 
+    url('/stol-do-masazu-mobilnego.jpg');
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    text-align: center;
+    gap: 2.4rem;
+    padding: 6rem 2rem;
+    min-height: 70vh;
+  }
+
+  &__localization {
+    font-family: var(--font-schibsted), sans-serif;
+    font-size: 2rem;
+    line-height: 140%;
+    color: $primary-light-10;
+    font-weight: 400;
+
+    // Pierwszy element ("Home")
+    span:first-child {
+      color: $secondary-light;
+      font-weight: 600;
+    }
+  }
+
+  h1 {
+    max-width: 90rem;
+    font-size: 5rem; // Mobilka: 5.6rem zgodnie z wytyczną
+
+    @media (min-width: 1024px) {
+      font-size: 7.2rem; // Desktop (lub możesz wpisać 6rem, jeśli wolałeś poprzednią wartość)
+    }
+  }
+}

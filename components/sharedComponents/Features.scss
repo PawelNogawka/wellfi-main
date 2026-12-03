@@ -1,0 +1,76 @@
+@use "../../styles/variables" as *;
+
+.features {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+
+  @media (min-width: 1024px) {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.6rem;
+
+    @media (min-width: 1024px) {
+      flex-wrap: nowrap;
+      align-items: stretch;
+      gap: 3.2rem;
+    }
+  }
+
+  &__box--left,
+  &__mobile-group {
+    width: calc(50% - 0.8rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+
+    @media (min-width: 1024px) {
+      width: auto;
+      flex: 1;
+      gap: 3.2rem; // Równy odstęp 2.8rem w pionie na desktopie
+    }
+  }
+
+  &__mobile-group {
+    @media (min-width: 1024px) {
+      display: contents; // Wraca do bezpiecznego układu 3 kolumn na desktopie
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: 1.6rem;
+
+    @media (min-width: 1024px) {
+      height: 100%;
+    }
+  }
+
+  &__box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+
+    @media (min-width: 1024px) {
+      gap: 3.2rem;
+
+      &--left,
+      &--right {
+        flex: 1.1;
+      }
+
+      &--image {
+        flex: 0.85;
+      }
+    }
+  }
+}

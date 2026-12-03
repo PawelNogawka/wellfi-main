@@ -1,0 +1,298 @@
+@use "../../styles/variables" as *;
+
+.form {
+  margin-bottom: 5rem;
+
+  @media (min-width: 1024px) {
+    margin-bottom: 10rem;
+  }
+&__error {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: #f28b82;
+    letter-spacing: 0.02em;
+
+    @media (min-width: 1024px) {
+      font-size: 1.3rem;
+    }
+
+    &::before {
+      content: "!";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.4rem;
+      height: 1.4rem;
+      border-radius: 50%;
+      background-color: rgba(242, 139, 130, 0.18);
+      border: 0.1rem solid rgba(242, 139, 130, 0.5);
+      font-size: 1rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    background-color: $secondary;
+    border-radius: 2.4rem;
+    overflow: hidden;
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      align-items: stretch;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding: 3.2rem 2.4rem;
+
+    @media (min-width: 1024px) {
+      width: 56%;
+      padding: 8rem;
+    }
+  }
+
+  &__header {
+    margin-bottom: 2rem;
+
+    @media (min-width: 1024px) {
+      margin-bottom: 4rem;
+    }
+
+    h2 {
+      text-align: center;
+    }
+  }
+
+  &__text {
+    color: $secondary-light;
+    text-align: center;
+    margin-top: 1.2rem;
+    font-size: 1.4rem;
+    line-height: 150%;
+
+    @media (min-width: 1024px) {
+      font-size: 1.6rem;
+      line-height: 160%;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  &__row {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+
+    @media (min-width: 640px) {
+      flex-direction: row;
+    }
+  }
+
+  &__group {
+    width: 100%;
+  }
+
+  &__input,
+  &__textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 0.1rem solid $primary-light-20;
+    padding: 1.2rem 0;
+    color: $secondary-light;
+    font-size: 1.4rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s ease;
+
+    
+
+    @media (min-width: 1024px) {
+      font-size: 1.6rem;
+    }
+
+    &::placeholder {
+      color: #b8a89e;
+      font-size: 1.4rem;
+
+      @media (min-width: 1024px) {
+        font-size: 1.6rem;
+      }
+    }
+
+    &:focus {
+      border-bottom-color: $secondary-light;
+    }
+  }
+
+  // Własny ostylowany dropdown
+  &__dropdown {
+    position: relative;
+    width: 100%;
+  }
+
+  &__select-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    text-align: left;
+    cursor: pointer;
+
+    &.is-open {
+      border-bottom-color: $secondary-light;
+
+      .form__select-arrow {
+        transform: rotate(180deg);
+        color: $secondary-light;
+      }
+    }
+  }
+
+  &__select-arrow {
+    flex-shrink: 0;
+    color: #b8a89e;
+    transition: transform 0.25s ease, color 0.25s ease;
+  }
+
+  &__select-menu {
+    position: absolute;
+    top: calc(100% + 0.6rem);
+    left: 0;
+    width: 100%;
+    z-index: 30;
+    list-style: none;
+    margin: 0;
+    padding: 0.6rem 0;
+    background-color: $primary-light-20;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 1.2rem;
+    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+  }
+
+  &__select-option {
+    padding: 1rem 1.6rem;
+    font-size: 1.4rem;
+    color: $secondary;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    @media (min-width: 1024px) {
+      font-size: 1.5rem;
+    }
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.25);
+    }
+
+    &.is-selected {
+      font-weight: 600;
+      background-color: rgba(255, 255, 255, 0.35);
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 9rem;
+  }
+
+  &__button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.6rem;
+
+    button,
+    a {
+      width: 100%;
+
+      @media (min-width: 640px) {
+        width: fit-content;
+      }
+    }
+  }
+
+  &__image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 22rem;
+    order: -1;
+
+    @media (min-width: 1024px) {
+      width: 44%;
+      height: auto;
+      min-height: 100%;
+      order: 1;
+    }
+  }
+
+  &__image {
+    object-fit: cover;
+  }
+
+  // Neutralizacja białego tła przeglądarki przy autouzupełnianiu
+  &__input:-webkit-autofill,
+  &__input:-webkit-autofill:hover,
+  &__input:-webkit-autofill:focus,
+  &__input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px $secondary inset !important; // Wypełnia pole kolorem tła formularza ($secondary)
+    -webkit-text-fill-color: $secondary-light !important;       // Zachowuje jasny kolor tekstu
+    transition: background-color 5000s ease-in-out 0s;          // Blokuje nagłą zmianę koloru
+  }
+}
+
+
+
+
+.form__status {
+    padding: 1.4rem 1.8rem;
+    border-radius: 1.2rem;
+    font-size: 1.4rem;
+    line-height: 150%;
+    margin-bottom: 2rem;
+    animation: fadeInStatus 0.25s ease-out;
+
+    @media (min-width: 1024px) {
+      font-size: 1.5rem;
+    }
+
+    &--success {
+      background-color: rgba(168, 230, 163, 0.12);
+      color: #c8f7c5;
+      border: 0.1rem solid rgba(168, 230, 163, 0.35);
+    }
+
+    &--error {
+      background-color: rgba(242, 139, 130, 0.12);
+      color: #ffd1cc;
+      border: 0.1rem solid rgba(242, 139, 130, 0.35);
+    }
+  }
+
+@keyframes fadeInStatus {
+  from {
+    opacity: 0;
+    transform: translateY(-0.4rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

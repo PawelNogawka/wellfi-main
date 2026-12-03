@@ -1,0 +1,65 @@
+@use "../../styles/variables" as *;
+
+.commute-banner {
+  width: 100%;
+  min-height: 55vh; // Mniejsza wysokość na mobilce
+  padding: 8rem 0 6rem 0; // Mniejszy padding na telefonach
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: 
+    linear-gradient(
+      rgba(52, 41, 36, 0.74), 
+      rgba(52, 41, 36, 0.74)
+    ), 
+    url('/masaz-plecow.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @media (min-width: 768px) {
+    min-height: 75vh; // Wyższy baner na komputerach
+    padding: 14rem 0 10rem 0;
+  }
+
+  &__container {
+    max-width: 75rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 3.5rem;
+
+    @media (min-width: 768px) {
+      gap: 5rem;
+    }
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  &__subtitle {
+    font-family: inherit;
+    color: $primary-light-10;
+    font-size: 1.6rem;
+    line-height: 140%;
+    margin: 0;
+    max-width: 65rem;
+
+  }
+
+  &__form-wrapper {
+    width: 100%;
+    max-width: 52rem;
+    display: flex;
+    justify-content: center;
+  }
+}

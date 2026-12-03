@@ -1,0 +1,26 @@
+@use "../../styles/variables" as *;
+
+.section-title {
+  font-family: var(--font-bricolage), sans-serif;
+  font-weight: 500;
+  
+  // Mobilka: 2.4rem i line-height 120%
+  font-size: 2.4rem;
+  line-height: 120%;
+  span{
+    font-weight: 500;
+  }
+
+  // Desktop (od 1024px)
+  @media (min-width: 1024px) {
+    font-size: 3.2rem;
+  }
+
+  &__first {
+    color: $secondary;
+  }
+
+  &__second {
+    color: $primary-dark;
+  }
+}

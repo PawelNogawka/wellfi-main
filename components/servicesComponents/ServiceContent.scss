@@ -1,0 +1,120 @@
+@use "../../styles/variables" as *;
+
+.service-content {
+  padding-bottom: 5rem;
+
+  @media (min-width: 1024px) {
+    padding-bottom: 10rem;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6rem;
+    }
+  }
+
+  &__article {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem; // Odstęp między blokami na mobilce
+
+    @media (min-width: 1024px) {
+      gap: 6.4rem; // Odstęp między blokami na desktopie
+    }
+  }
+
+  // Blok łączący nagłówek i jego zawartość
+  &__block {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem; // Odstęp 2.4rem pod SectionTitle
+  }
+
+  &__text {
+    font-size: 1.6rem;
+    line-height: 160%;
+    color: $primary-dark;
+  }
+
+  // Lista przebiegu sesji i przygotowania (wspólny styl)
+  &__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    &-title {
+      font-family: var(--font-bricolage), sans-serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: $primary-dark;
+      line-height: 130%;
+    }
+
+    &-text {
+      font-size: 1.6rem;
+      line-height: 160%;
+      color: $primary-dark;
+    }
+  }
+
+  // Lista korzyści
+  &__benefits {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.6rem;
+    }
+  }
+
+  &__benefit {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    span {
+      font-size: 1.6rem;
+      line-height: 150%;
+      color: $primary-dark;
+    }
+  }
+
+  // Prawy panel boczny z widgetem (sticky, odklejony od nawigacji)
+  &__right {
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      width: 36rem;
+      flex-shrink: 0;
+      position: sticky;
+      top: 11.5rem;
+      align-self: flex-start; // Wymagane dla poprawnego działania sticky w flexboxie
+    }
+  }
+
+  a {
+    width: 100%;
+  }
+}

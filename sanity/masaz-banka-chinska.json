@@ -1,0 +1,61 @@
+{
+  "_type": "service",
+  "title": "Masaż bańką chińską",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-banka-chinska"
+  },
+  "subtitle": "Masaż podciśnieniowy poprawiający jędrność i gładkość skóry lub pomagający rozluźnić mięśnie – z siłą zassania dopasowaną do Ciebie.",
+  "shortDescription": "Skuteczny sposób na wygładzenie skóry, zmniejszenie widoczności cellulitu oraz rozluźnienie mięśni pleców, szyi czy nóg.",
+  "duration": "45 / 60 minut",
+  "schedule": "Poniedziałek – Sobota, 10:00 – 19:00",
+  "price": "160 zł za sesję",
+  "bookingButtonText": "Zarezerwuj bańkę chińską",
+  "aboutService": "Masaż bańką chińską wykorzystuje podciśnienie – gumowa bańka zasysa skórę, a ja przesuwam ją po natłuszczonym ciele. Dzięki temu silnie pobudzam krążenie i rozgrzewam masowane miejsce od środka. Masaż można wykonać na dwa sposoby, w zależności od tego, czego potrzebujesz. W wersji modelującej (najczęściej na uda, pośladki czy brzuch) pomaga wygładzić skórę, poprawić jej jędrność i zmniejszyć widoczność cellulitu. W wersji spokojniejszej świetnie sprawdza się na plecach, szyi, barkach czy łydkach – pozwala rozluźnić mięśnie i przynosi uczucie lekkości nóg. Siłę zassania bańki zawsze dopasowuję na bieżąco do wrażliwości Twojej skóry.",
+  "whatToExpectTitle": "Jak przebiega masaż?",
+  "steps": [
+    {
+      "_key": "step-1",
+      "stepNumber": 1,
+      "title": "Nałożenie olejku i rozgrzanie skóry",
+      "description": "Nakładam sporą ilość olejku do masażu, żeby bańka mogła swobodnie przesuwać się po skórze, i wstępnie rozmasowuję ciało dłońmi."
+    },
+    {
+      "_key": "step-2",
+      "stepNumber": 2,
+      "title": "Przyłożenie bańki i dobranie siły",
+      "description": "Przykładam gumową bańkę do skóry i dopasowuję siłę zassania tak, by masaż był skuteczny, ale komfortowy."
+    },
+    {
+      "_key": "step-3",
+      "stepNumber": 3,
+      "title": "Masaż bańką",
+      "description": "Przesuwam bańkę po wybranej partii ciała – bardziej dynamicznie przy pracy nad jędrnością skóry i cellulitem, albo spokojniej, gdy celem jest rozluźnienie mięśni."
+    },
+    {
+      "_key": "step-4",
+      "stepNumber": 4,
+      "title": "Wyciszenie i zakończenie",
+      "description": "Na koniec zdejmuję bańkę i wykonuję kilka spokojnych ruchów dłońmi, żeby wyciszyć skórę i rozprowadzić resztę olejku."
+    }
+  ],
+  "benefits": [
+    "Wygładzenie skóry i zmniejszenie widoczności cellulitu",
+    "Poprawa jędrności i elastyczności skóry (np. na udach, pośladkach czy brzuchu)",
+    "Rozgrzanie i rozluźnienie mięśni pleców, szyi oraz barków",
+    "Pobudzenie krążenia i uczucie lekkości nóg",
+    "Lepsze nawilżenie i odżywienie skóry dzięki olejkowi wmasowanemu w rozgrzane ciało"
+  ],
+  "faq": [
+    {
+      "_key": "faq-1",
+      "question": "Czy masaż bańką chińską boli i czy zostawia ślady?",
+      "answer": "Masaż jest odczuwalny (czuć wyraźne zassanie i ciepło), ale nie powinien sprawiać ostrego bólu – siłę bańki zawsze dobieram do Twojej wrażliwości. Po masażu skóra jest wyraźnie zaczerwieniona i rozgrzana, a przy delikatniejszych naczynkach na początku mogą pojawić się drobne siniaki, które znikają po kilku dniach. Przy kolejnych masażach skóra staje się bardziej odporna."
+    },
+    {
+      "_key": "faq-2",
+      "question": "Jak często warto robić ten masaż?",
+      "answer": "Jeśli celem jest wygładzenie skóry i zmniejszenie cellulitu, najlepsze efekty daje seria 8–12 masaży wykonywanych co 2–3 dni. Jeśli przychodzisz na rozluźnienie mięśni pleców czy nóg, wystarczy pojedynczy masaż wtedy, gdy czujesz taką potrzebę."
+    }
+  ]
+}

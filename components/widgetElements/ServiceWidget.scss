@@ -1,0 +1,75 @@
+@use "../../styles/variables" as *;
+
+.service-widget {
+  background-color: $secondary;
+  border-radius: 2.4rem;
+  display: flex;
+  flex-direction: column;
+
+  // Padding mobilny: pionowy 2.4rem, poziomy 2rem
+  padding: 2.4rem 2rem;
+
+  // Padding desktopowy: góra 3.2rem, reszta 2.4rem
+  @media (min-width: 1024px) {
+    padding: 3.2rem 2.4rem 2.4rem;
+  }
+
+  &__heading,
+  .service-widgrt__heading {
+    // Zabezpieczenie przed literówką w klasie
+    color: #fff;
+    font-size: 2.4rem;
+    font-weight: 500;
+    line-height: 120%;
+    margin-bottom: 2rem; // Odstęp między h3 a tekstem na mobilce
+
+    @media (min-width: 1024px) {
+      margin-bottom: 3.2rem; // Odstęp między h3 a tekstem na desktopie
+    }
+  }
+
+  &__text {
+    color: $primary-light;
+    line-height: 160%;
+    font-size: 1.6rem;
+    margin-bottom: 2rem; // Odstęp między tekstem a pierwszym boxem na mobilce
+
+    @media (min-width: 1024px) {
+      margin-bottom: 3.2rem; // Odstęp między tekstem a pierwszym boxem na desktopie
+    }
+  }
+
+  &__box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.4rem; // Odstęp między boxami na mobilce
+
+    @media (min-width: 1024px) {
+      margin-bottom: 2.4rem; // Odstęp między boxami na desktopie
+        gap: 0.8rem;
+    }
+
+    // Ostatni box ma większy odstęp do przycisku Book Now
+    &:last-of-type {
+      margin-bottom: 2rem;
+
+      @media (min-width: 1024px) {
+        margin-bottom: 3.2rem;
+      }
+    }
+  }
+
+  &__title {
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
+  &__span {
+    color: $primary-light-20;
+    font-size: 1.6rem;
+  }
+
+
+}

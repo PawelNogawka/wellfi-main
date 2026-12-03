@@ -1,0 +1,113 @@
+@use "../../styles/variables" as *;
+
+.faq {
+  padding: 5rem 0;
+
+  @media (min-width: 1024px) {
+    padding: 10rem 0;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+
+    @media (min-width: 1024px) {
+      gap: 8rem;
+    }
+  }
+
+  &__title-wrapper {
+    text-align: left;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+
+    @media (min-width: 1024px) {
+      gap: 2.4rem;
+    }
+  }
+
+  // Cały kafelek w 100% klikalny (wraz z paddingiem góra/dół)
+  &__item {
+    background-color: $primary-light-20;
+    border-radius: 1.6rem;
+    padding: 1.4rem 1.6rem;
+    cursor: pointer;
+    user-select: none;
+    transition: border-radius 0.3s ease;
+
+    @media (min-width: 1024px) {
+      border-radius: 2.4rem;
+      padding: 3.2rem;
+    }
+  }
+
+  &__question-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__question-text {
+    font-family: var(--font-bricolage), sans-serif;
+    color: $primary-dark;
+    font-size: 1.6rem;
+    line-height: 120%;
+    font-weight: 400; // Regular
+
+    @media (min-width: 1024px) {
+      font-size: 2.4rem;
+    }
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-left: 1.6rem;
+
+    img {
+      width: 2rem;
+      height: 2rem;
+
+      @media (min-width: 1024px) {
+        width: 2.4rem;
+        height: 2.4rem;
+      }
+    }
+  }
+
+  // Płynna animacja rozwijania odpowiedzi
+  &__answer-wrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.3s ease-out;
+
+    .faq__item--open & {
+      grid-template-rows: 1fr;
+    }
+  }
+
+  &__answer-content {
+    overflow: hidden;
+  }
+
+  &__answer-text {
+    color: $secondary;
+    font-size: 1.4rem;
+    line-height: 150%;
+    margin-top: 1rem; // Odstęp między pytaniem a odpowiedzią na tel
+
+    @media (min-width: 1024px) {
+      font-size: 1.8rem;
+      line-height: 140%;
+      margin-top: 1.6rem; // Odstęp między pytaniem a odpowiedzią na kompach
+    }
+  }
+}

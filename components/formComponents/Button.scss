@@ -1,0 +1,49 @@
+@use "../../styles/variables" as *;
+
+.btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.6rem 3.2rem; // 1.6rem vertical na mobilce, 3.2rem horizontal
+  font-size: 1.6rem;
+  font-weight: 400; // regular
+  font-family: var(--font-bricolage), sans-serif;
+  border-radius: 6rem;
+  letter-spacing: 0.03rem;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  text-decoration: none;
+  border: 0.1rem solid transparent; // bezpieczny border zapobiegający skokom
+
+  @media (min-width: 1024px) {
+    padding: 2rem 3.2rem; // 2rem vertical na komputerze
+  }
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  // 1. Wariant jasny (bgc primary-light, tekst primary-dark)
+  &--light {
+    background-color: $primary-light;
+    color: $primary-dark;
+    border-color: $primary-light;
+  }
+
+  // 2. Wariant przezroczysty (transparent, border i tekst w primary-light)
+  &--transparent {
+    background-color: transparent;
+    color: $primary-light;
+    border-color: $primary-light;
+  }
+
+  // 3. Wariant ciemny (bgc primary-dark, tekst primary-light)
+  &--dark {
+    background-color: $primary-dark;
+    color: $primary-light;
+    border-color: $primary-dark;
+  }
+}

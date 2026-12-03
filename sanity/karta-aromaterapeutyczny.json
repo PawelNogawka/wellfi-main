@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-aromaterapeutyczny",
+  "_type": "servicesCard",
+  "title": "Masaż Aromaterapeutyczny",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-aromaterapeutyczny"
+  },
+  "category": "Masaż całego ciała na naturalnych olejkach eterycznych",
+  "description": "Spokojny masaż całego ciała, podczas którego w tle unosi się zapach naturalnych olejków. Dobry, jeśli chcesz po prostu leżeć i odpoczywać."
+}

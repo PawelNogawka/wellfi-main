@@ -1,0 +1,42 @@
+@use "../../styles/variables" as *;
+
+.services {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+
+  .section-heading{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   
+   h2{
+    text-align: center;
+   }
+  }
+  
+    @media (min-width: 1200px) {
+        padding-top: 10rem;
+  padding-bottom: 10rem;
+    }
+
+  &__container {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; // Odstępy między kartami na telefonach
+
+    // Na tabletach i komputerach wracamy do grida z 4 kolumnami
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3.5rem;
+    }
+
+    @media (min-width: 1200px) {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4rem; 
+    }
+  }
+}

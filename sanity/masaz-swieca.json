@@ -1,0 +1,78 @@
+{
+  "_type": "service",
+  "title": "Masaż świecą",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-swieca"
+  },
+  "subtitle": "Mobilny masaż ciepłym, aromatycznym olejkiem z roztopionej świecy – z dojazdem pod wskazany adres.",
+  "shortDescription": "Połączenie spokojnego masażu relaksacyjnego, przyjemnego ciepła i nawilżenia skóry. Przyjeżdżam do Ciebie z całym wyposażeniem.",
+  "duration": "60 / 90 minut",
+  "schedule": "Poniedziałek – Sobota, 10:00 – 19:00",
+  "price": "190 zł za sesję",
+  "bookingButtonText": "Zarezerwuj masaż świecą",
+  "aboutService": "Masaż świecą to zabieg relaksacyjny wykonywany ciepłym olejkiem, który powstaje z roztopionej świecy do masażu. Zamiast zwykłego oleju używam tu naturalnej mieszanki na bazie maseł roślinnych i wosków – po podgrzaniu zamienia się ona w ciepły, płynny olejek o przyjemnej temperaturze. Rozprowadzam go powolnymi, płynnymi ruchami, dzięki czemu ciało szybko się rozgrzewa, napięte mięśnie puszczają, a sucha skóra zostaje dobrze nawilżona i natłuszczona.\n\nZabieg wykonuję z dojazdem do Twojego domu lub apartamentu, przy spokojnej muzyce i blasku świec. Przed rozpoczęciem wybierasz zapach świecy (trawa cytrynowa, grzane wino, płatki magnolii lub lawenda z wanilią) oraz zakres zabiegu – masaż może obejmować całe ciało albo wybrane partie, takie jak plecy, kark czy nogi. Dla pełnego komfortu i utrzymania ciepła odkrywana jest wyłącznie ta partia ciała, którą w danym momencie masuję, a reszta pozostaje przykryta ręcznikiem.",
+  "whatToExpectTitle": "Jak wygląda wizyta krok po kroku?",
+  "steps": [
+    {
+      "_key": "step-1",
+      "stepNumber": 1,
+      "title": "Umawiamy termin",
+      "description": "Ustalamy dogodny dla Ciebie dzień, godzinę oraz adres dojazdu."
+    },
+    {
+      "_key": "step-2",
+      "stepNumber": 2,
+      "title": "Przyjeżdżam i przygotowuję stanowisko",
+      "description": "Dojeżdżam z pełnym sprzętem, rozkładam stół, przygotowuję ręczniki oraz włączam spokojną muzykę."
+    },
+    {
+      "_key": "step-3",
+      "stepNumber": 3,
+      "title": "Wybór zapachu i podgrzanie świecy",
+      "description": "Wybierasz jedną z czterech świec: trawę cytrynową, grzane wino, płatki magnolii lub lawendę z wanilią. Zapalam ją, aby wosk powoli zamienił się w ciepły olejek."
+    },
+    {
+      "_key": "step-4",
+      "stepNumber": 4,
+      "title": "Masaż i sprzątanie",
+      "description": "Wylewam ciepły olejek na skórę i wykonuję spokojny, rozluźniający masaż. Po zabiegu sam składam sprzęt i zostawiam pokój w porządku."
+    }
+  ],
+  "benefits": [
+    "Wyraźne rozgrzanie i rozluźnienie spiętych mięśni",
+    "Głębokie nawilżenie, natłuszczenie i wygładzenie suchej skóry",
+    "Wyciszenie i redukcja stresu dzięki ciepłu oraz aromaterapii",
+    "Poprawa krążenia i uczucie lekkości po ciężkim dniu",
+    "Komfort zabiegu we własnym domu bez konieczności dojazdów"
+  ],
+  "faq": [
+    {
+      "_key": "faq-1",
+      "question": "Czy wosk ze świecy nie parzy skóry?",
+      "answer": "Nie. Specjalne świece do masażu mają niską temperaturę topnienia – po roztopieniu olejek jest przyjemnie ciepły, ale nie gorący. Zanim wyleję go na Twoje ciało, zawsze sprawdzam temperaturę na własnej dłoni."
+    },
+    {
+      "_key": "faq-2",
+      "question": "Czy po masażu trzeba zmywać olejek ze skóry?",
+      "answer": "Nie ma takiej potrzeby. Roztopiona świeca składa się z naturalnych maseł i olejów roślinnych, które dobrze się wchłaniają, odżywiają skórę i zostawiają na niej delikatny zapach."
+    },
+    {
+      "_key": "faq-3",
+      "question": "Jakie zapachy świec mam do wyboru?",
+      "answer": "Mam ze sobą cztery warianty: orzeźwiającą trawę cytrynową, korzenne grzane wino, kwiatowe płatki magnolii oraz kojącą lawendę z wanilią. Zapach wybierasz tuż przed rozpoczęciem masażu."
+    },
+    {
+      "_key": "faq-4",
+      "question": "Jak ubrać się do masażu i czy będę przykryty?",
+      "answer": "Do zabiegu rozbierasz się do bielizny. Aby utrzymać ciepło i zapewnić Ci pełen komfort, odkrywana jest wyłącznie ta partia ciała, którą aktualnie masuję – reszta pozostaje cały czas okryta ręcznikiem."
+    },
+    {
+      "_key": "faq-5",
+      "question": "Jakie są przeciwwskazania do masażu świecą?",
+      "answer": "Z zabiegu należy zrezygnować przy gorączce, ostrych stanach zapalnych, alergii na składniki świec (np. masło shea, wosk pszczeli, olejki eteryczne), infekcjach skórnych, świeżych urazach, zakrzepicy oraz chorobach nowotworowych (bez zgody lekarza)."
+    }
+  ],
+  "seoTitle": "Masaż Świecą z Dojazdem | Podhale i Pieniny",
+  "seoDescription": "Mobilny masaż ciepłą świecą z dojazdem do domu i apartamentu. Wybierz zapach (trawa cytrynowa, grzane wino, magnolia, lawenda) i rozluźnij mięśnie. Zarezerwuj."
+}

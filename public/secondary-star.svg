@@ -1,0 +1,24 @@
+<svg width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<mask id="stroke0_405_408" fill="white">
+<path d="M16 12C11.5817 12 8 15.5817 8 20C12.4183 20 16 16.4183 16 12Z"/>
+</mask>
+<path d="M16 12C16 16.4183 12.4183 20 8 20C8 15.5817 11.5817 12 16 12Z" stroke-width="2" stroke="#735B4B" mask="url(#stroke0_405_408)"/>
+<mask id="stroke1_405_408" fill="white">
+<path d="M16 12C11.5817 12 8 8.41828 8 4C12.4183 4 16 7.58172 16 12Z"/>
+</mask>
+<path d="M16 12C16 7.58172 12.4183 4 8 4C8 8.41828 11.5817 12 16 12Z" stroke-width="2" stroke="#735B4B" mask="url(#stroke1_405_408)"/>
+<mask id="stroke2_405_408" fill="white">
+<path d="M0 12C4.41828 12 8 15.5817 8 20C3.58172 20 0 16.4183 0 12Z"/>
+</mask>
+<path d="M0 12C0 16.4183 3.58172 20 8 20C8 15.5817 4.41828 12 0 12Z" stroke-width="2" stroke="#735B4B" mask="url(#stroke2_405_408)"/>
+<mask id="stroke3_405_408" fill="white">
+<path d="M0 12C4.41828 12 8 8.41828 8 4C3.58172 4 0 7.58172 0 12Z"/>
+</mask>
+<path d="M0 12C0 7.58172 3.58172 4 8 4C8 8.41828 4.41828 12 0 12Z" stroke-width="2" stroke="#735B4B" mask="url(#stroke3_405_408)"/>
+<mask id="stroke4_405_408" fill="white">
+<path d="M16 12C16 16.4183 12.4183 20 8 20C3.58172 20 0 16.4183 0 12C0 7.58172 3.58172 4 8 4C12.4183 4 16 7.58172 16 12Z"/>
+</mask>
+<path d="M16 12C16 16.4183 12.4183 20 8 20C3.58172 20 0 16.4183 0 12C0 7.58172 3.58172 4 8 4C12.4183 4 16 7.58172 16 12Z" stroke-width="2" stroke="#735B4B" mask="url(#stroke4_405_408)"/>
+</g>
+</svg>

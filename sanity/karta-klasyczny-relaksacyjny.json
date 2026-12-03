@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-klasyczny-relaksacyjny",
+  "_type": "servicesCard",
+  "title": "Masaż klasyczny relaksacyjny",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-klasyczny-relaksacyjny"
+  },
+  "category": "Regeneracja i redukcja napięcia mięśniowego",
+  "description": "Harmonijne połączenie klasycznych technik masażu z płynnymi, odprężającymi ruchami, które skutecznie znoszą napięcie mięśniowe i przywracają ciału pełną równowagę."
+}

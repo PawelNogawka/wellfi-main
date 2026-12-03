@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-masaz-dla-par",
+  "_type": "servicesCard",
+  "title": "Masaż dla par",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-dla-par"
+  },
+  "category": "Mobilny masaż dla dwóch osób z dojazdem",
+  "description": "Masaż wykonywany kolejno dla dwóch osób w Waszym domu lub apartamencie. Każde z Was wybiera własny rodzaj masażu oraz zapach olejku z oferty."
+}

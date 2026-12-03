@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-banka-chinska",
+  "_type": "servicesCard",
+  "title": "Masaż bańką chińską",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-banka-chinska"
+  },
+  "category": "Intensywne ujędrnianie i modelowanie sylwetki",
+  "description": "Doskonały wybór dla osób pragnących wygładzić skórę, zmniejszyć widoczność cellulitu oraz pobudzić metabolizm tkanek poprzez kontrolowane podciśnienie."
+}

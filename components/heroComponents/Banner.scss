@@ -1,0 +1,46 @@
+@use "../../styles/variables" as *;
+
+.banner {
+  width: 100%;
+
+  // Tło z obrazkiem oraz nałożoną warstwą kolorystyczną (#342924 o kryciu 40%)
+  background-image: linear-gradient(
+      rgba(52, 41, 36, 0.74), 
+      rgba(52, 41, 36, 0.74)
+    ), 
+    url('/masaz-relaksacyjny-plecow.jpg');
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 99vh;
+  }
+
+  &__hero {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 95rem;
+  }
+
+  &__text {
+    font-family: var(--font-schibsted), sans-serif; // Drugi font dla tekstu
+    color: $primary-light-10;
+    font-size: 1.6rem; // Rozmiar na telefonach
+    margin-bottom: 3rem;
+    line-height: 140%;
+
+    // Rozmiar na komputerach (od 768px w górę)
+    @media (min-width: 768px) {
+      font-size: 2rem;
+    }
+  }
+}

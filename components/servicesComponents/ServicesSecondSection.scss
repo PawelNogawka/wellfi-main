@@ -1,0 +1,57 @@
+@use "../../styles/variables" as *;
+
+.services-second {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  @media (min-width: 1024px) {  padding-top: 10rem;
+  padding-bottom: 10rem;}
+ 
+
+  &__header {
+    display: flex;
+    flex-direction: column; // Na telefonach tekst pod spodem
+    align-items: flex-start;
+    margin-bottom: 4rem;
+
+    @media (min-width: 1024px) {
+      flex-direction: row; // Układ obok siebie na desktopie
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8rem;
+    }
+  }
+
+  &__text {
+    max-width: 100%;
+    line-height: 160%;
+    color: $secondary;
+    text-align: left;
+    margin-top: 1.6rem;    // Wymagany odstęp od góry na telefonie
+   
+    font-size: 1.4rem;
+
+    @media (min-width: 1024px) {
+      max-width: 37rem;
+      text-align: right;
+      justify-self: flex-end;
+      margin-top: 0;
+      margin-bottom: 0;
+      font-size: 1.6rem;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 1fr; // 1 kolumna na mobile
+    gap: 2rem; // Mniejszy odstęp na urządzeniach mobilnych
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    // Od 1024px / 768px – 3 równe kolumny w jednym wierszu z odstępem 11rem
+    @media (min-width: 1024px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11rem;
+    }
+  }
+}

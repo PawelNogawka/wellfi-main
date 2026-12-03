@@ -1,0 +1,79 @@
+{
+  "_type": "service",
+  "title": "Masaż dla par",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-dla-par"
+  },
+  "subtitle": "Mobilny masaż dla dwóch osób z dojazdem na Podhalu i Pieninach – w Twoim domu lub mieszkaniu.",
+  "shortDescription": "Masaż dla dwóch osób wykonywany jedna po drugiej, z dojazdem i pełnym wyposażeniem pod wskazany adres.",
+  "duration": "2 x 60 minut",
+  "schedule": "Poniedziałek – Sobota, 10:00 – 19:00",
+  "price": "od 360 zł za sesję",
+  "bookingButtonText": "Zarezerwuj masaż dla par",
+  "aboutService": "Masaż dla par to usługa realizowana z dojazdem do domu, apartamentu lub domku na wynajem na terenie Podhala i Pienin. Nie trzeba nigdzie wyjeżdżać – przywożę ze sobą stół do masażu, świeże ręczniki, olejki oraz świece.\n\nMasaże odbywają się jeden po drugim – najpierw masowana jest pierwsza osoba, a zaraz po niej druga. Dzięki temu w pokoju wystarczy miejsce na jeden stół, a druga osoba w tym czasie spokojnie odpoczywa. Przed rozpoczęciem każdy wybiera interesujący go rodzaj masażu oraz zapach olejku lub świecy.",
+  "whatToExpectTitle": "Jakie masaże możecie wybrać?",
+  "steps": [
+    {
+      "_key": "step-1",
+      "stepNumber": 1,
+      "title": "Masaż relaksacyjny klasyczny",
+      "description": "Klasyczny masaż całego ciała lub wybranych partii (np. pleców i nóg) na neutralnym oleju, nastawiony na rozluźnienie mięśni i odpoczynek."
+    },
+    {
+      "_key": "step-2",
+      "stepNumber": 2,
+      "title": "Masaż ciepłą świecą",
+      "description": "Masaż roztopionym, ciepłym olejkiem z naturalnych maseł roślinnych i wosków o wybranym zapachu, który rozgrzewa ciało i nawilża skórę."
+    },
+    {
+      "_key": "step-3",
+      "stepNumber": 3,
+      "title": "Masaż aromaterapeutyczny",
+      "description": "Masaż relaksacyjny z dodatkiem wybranych naturalnych olejków eterycznych (m.in. lawenda, pomarańcza, eukaliptus, sosna) rozpuszczonych w oleju bazowym."
+    },
+    {
+      "_key": "step-4",
+      "stepNumber": 4,
+      "title": "Masaż bańką chińską",
+      "description": "Masaż podciśnieniowy poprawiający jędrność i gładkość skóry oraz pomagający rozluźnić mięśnie pleców, szyi czy nóg."
+    },
+    {
+      "_key": "step-5",
+      "stepNumber": 5,
+      "title": "Masaż Kobido",
+      "description": "Japoński masaż twarzy, szyi i dekoltu wykonywany dłońmi – rozluźnia mięśnie twarzy, poprawia jej owal i wygładza skórę."
+    }
+  ],
+  "benefits": [
+    "Masaż we własnym domu lub apartamencie bez konieczności dojazdów",
+    "Możliwość wyboru różnych rodzajów masażu i zapachów dla każdej z osób",
+    "Rozluźnienie mięśni i odpoczynek po wysiłku lub podróży",
+    "Nawilżenie i poprawa wyglądu skóry",
+    "Pełne wyposażenie (stół, ręczniki, olejki) zapewnione na miejscu"
+  ],
+  "faq": [
+    {
+      "_key": "faq-1",
+      "question": "Czy masaże odbywają się równocześnie, czy jeden po drugim?",
+      "answer": "Masaże wykonywane są jeden po drugim – najpierw masowana jest pierwsza osoba, a po krótkiej przerwie na zmianę ręczników druga."
+    },
+    {
+      "_key": "faq-2",
+      "question": "Czy musimy wybrać ten sam rodzaj masażu?",
+      "answer": "Nie. Każda z osób może zdecydować się na inny masaż z oferty (np. jedna osoba wybiera masaż świecą, a druga Kobido lub klasyczny) oraz inny zapach olejku."
+    },
+    {
+      "_key": "faq-3",
+      "question": "Ile miejsca potrzeba w pokoju?",
+      "answer": "Ponieważ masaże odbywają się po kolei, wystarczy miejsce na rozłożenie jednego stołu do masażu oraz trochę wolnej przestrzeni wokół niego."
+    },
+    {
+      "_key": "faq-4",
+      "question": "Jak przygotować się do masażu dla par?",
+      "answer": "Wystarczy wygospodarować miejsce w pokoju i wziąć wcześniej prysznic. Jeśli jedna z osób wybiera masaż Kobido, przed rozpoczęciem trzeba zmyć makijaż. Resztę sprzętu przywożę ze sobą."
+    }
+  ],
+  "seoTitle": "Masaż dla Par z Dojazdem | Podhale i Pieniny",
+  "seoDescription": "Mobilny masaż dla dwóch osób z dojazdem do domu lub apartamentu na Podhalu i Pieninach. Wybierzcie masaż z oferty i odpocznijcie na miejscu. Zarezerwuj termin."
+}

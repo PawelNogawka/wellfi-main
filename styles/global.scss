@@ -1,0 +1,60 @@
+@use "./styles/variables" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+b {
+  font-family: var(--font-bricolage), sans-serif;
+}
+
+.widget-title {
+  margin-bottom: 5rem;
+}
+
+.banner-padding {
+  margin-top: 11rem;
+  padding-bottom: 5rem;
+}
+
+:root {
+  --select-focus: blue;
+  --select-arrow: var(--select-border);
+}
+
+html {
+  font-size: 62.5%;
+  font-family: var(--font-schibsted), sans-serif;
+  overflow-x: hidden;
+  scroll-padding: 20rem;
+  //scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1.6rem;
+  overflow-x: hidden;
+  background-color: #fff;
+}
+
+button {
+  border: 0;
+  background: 0;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+img {
+  object-fit: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  //border-radius: 1.3rem;
+}

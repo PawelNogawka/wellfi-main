@@ -1,0 +1,116 @@
+@use "../../styles/variables" as *;
+
+.values-section {
+  .section-heading {
+    h2 {
+      text-align: left;
+    }
+
+    p {
+      text-align: left;
+    }
+  }
+  width: 100%;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: $secondary; // #342924
+
+  @media (min-width: 992px) {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem; // 4rem na telefonie
+
+    @media (min-width: 992px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12rem; // 12rem na komputerze
+    }
+  }
+
+  &__left {
+    width: 100%;
+
+    @media (min-width: 992px) {
+      width: 33.333%; // 1/3 miejsca dla lewej strony na komputerach
+    }
+  }
+
+  &__right {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+
+    @media (min-width: 992px) {
+      width: 66.666%; // 2/3 miejsca dla prawej strony na komputerach
+      gap: 4.5rem;
+    }
+  }
+}
+
+.value-item {
+  display: flex;
+  flex-direction: row; // Ikona i zawartość obok siebie również na telefonie
+  align-items: flex-start;
+  gap: 1rem; // Odstęp 1rem między ikoną a blokiem tekstu na telefonie
+
+  @media (min-width: 768px) {
+    gap: 2rem; // Odstęp 2rem na komputerze
+  }
+
+  &__icon-wrapper {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    object-fit: contain;
+
+    @media (min-width: 768px) {
+      width: 4.2rem;
+      height: 4.2rem;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem; // Odstęp między tytułem a tekstem
+  }
+
+  &__title {
+    font-family: var(--font-bricolage), sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: $secondary-light;
+    margin: 0;
+
+    @media (min-width: 768px) {
+      font-size: 2.4rem;
+    }
+  }
+
+  &__text {
+    font-family: inherit;
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 150%;
+    color: $primary-subtle;
+    margin: 0;
+
+    @media (min-width: 768px) {
+      font-size: 1.6rem;
+      line-height: 160%;
+    }
+  }
+}

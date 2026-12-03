@@ -1,0 +1,65 @@
+@use "../../styles/variables" as *;
+
+.news-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 48rem;
+
+  &__group {
+    display: flex;
+    align-items: stretch; // Rozciąga input i button na pełną wysokość paska
+    background-color: #BCAEA5; // Tło paska dla inputa
+    border-radius: 6rem; // Zaokrąglenie całej pigułki
+    padding: 0; // Brak wewnętrznego paddingu, żeby button przylegał do krawędzi
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden; // Przycisk i input idealnie mieszczą się w zaokrągleniu 6rem
+  }
+
+  &__input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: var(--font-bricolage), sans-serif;
+    font-size: 1.6rem;
+    color: $primary-dark;
+    padding-left: 2.4rem;
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+
+    // Placeholder z czcionką Schibsted Grotesk
+    &::placeholder {
+      font-family: 'Schibsted Grotesk', sans-serif;
+      color: #816857;
+      font-size: 1.6rem;
+      line-height: 160%;
+      opacity: 1;
+    }
+  }
+
+  // Stylowanie przycisku wewnątrz formularza
+  .btn {
+    border-radius: 6rem; // Zachowuje zaokrąglenie pigułki z prawej strony
+    height: 100%; // Pełna wysokość paska
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  &__error {
+    color: #ff6b6b;
+    font-size: 1.3rem;
+    margin-top: 0.8rem;
+    padding-left: 2.4rem;
+  }
+
+  &__success {
+    color: $primary-light;
+    font-size: 1.3rem;
+    margin-top: 0.8rem;
+    padding-left: 2.4rem;
+  }
+}

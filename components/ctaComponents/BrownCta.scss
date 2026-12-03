@@ -1,0 +1,44 @@
+@use "../../styles/variables" as *;
+.brown-cta {
+  // Zewnętrzne marginesy (odstęp od innych sekcji)
+  margin: 5rem 0;
+  border-radius: 1.6rem;
+
+  @media (min-width: 768px) {
+    margin: 10rem 0;
+    border-radius: 2.4rem;
+  }
+
+  // Wewnętrzne paddingi
+  padding: 3.2rem 2.4rem;
+
+  @media (min-width: 768px) {
+    padding: 6.4rem;
+  }
+  
+  // Tło: obrazek /3.jpg z nałożoną warstwą koloru #735B4B o kryciu 90%
+  background-image: linear-gradient(
+      rgba(115, 91, 75, 0.9), 
+      rgba(115, 91, 75, 0.9)
+    ), 
+    url('/stol-do-masazu-mobilnego.jpg');
+    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 1.6rem;
+
+  &__text {
+    color: $primary-light-10;
+    margin-top: 1.2rem;
+    margin-bottom: 4rem;
+    font-size: 1.6rem;
+    line-height: 160%;
+    font-family: var(--font-schibsted), sans-serif;
+  }
+}

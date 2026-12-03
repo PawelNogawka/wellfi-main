@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-kobido",
+  "_type": "servicesCard",
+  "title": "Masaż Kobido",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-kobido"
+  },
+  "category": "Niechirurgiczny lifting twarzy i głęboki relaks",
+  "description": "Zaawansowany japoński rytuał odmładzający, który stymuluje głębokie warstwy skóry i mięśni, poprawiając owal twarzy bez medycyny estetycznej."
+}

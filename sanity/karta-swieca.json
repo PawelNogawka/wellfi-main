@@ -1,0 +1,11 @@
+{
+  "_id": "servicesCard-swieca",
+  "_type": "servicesCard",
+  "title": "Masaż ciepłą świecą",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-ciepla-swieca"
+  },
+  "category": "Aromatyczny rytuał odżywczy",
+  "description": "Zmysłowy zabieg z wykorzystaniem ciepłego, naturalnego wosku ze świecy masażowej, który intensywnie nawilża skórę i głęboko relaksuje całe ciało."
+}

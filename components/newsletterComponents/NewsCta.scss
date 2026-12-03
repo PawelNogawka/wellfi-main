@@ -1,0 +1,89 @@
+@use "../../styles/variables" as *;
+
+.news-cta {
+  background-color: $secondary;
+  background-image: url("/pattern.svg");
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+
+  // Mobilka: padding top 3.2rem, bottom 4rem, boki 0
+  padding: 3.2rem 0 4rem 0;
+
+  // Desktop (od 1024px): padding top 8.8rem, bottom 10rem, boki 0
+  @media (min-width: 1024px) {
+    padding: 8.8rem 0 10rem 0;
+  }
+
+  h2 {
+    max-width: 30rem;
+  }
+
+  @media (min-width: 1024px) {
+    h2 {
+      max-width: 60rem;
+      text-align: left;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%; // Gwarantuje pełną szerokość wewn. Wrapper
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      justify-content: space-between; // Dopycha left do lewej, right do prawej
+      align-items: flex-start;
+      text-align: left;
+    }
+  }
+
+  &__left {
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      width: auto;
+      flex: 0 1 auto; // Zapobiega rozciąganiu kolumny, pozwalając na czysty space-between
+    }
+  }
+
+  &__right {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+
+    @media (min-width: 1024px) {
+      width: auto;
+      max-width: 45rem; // Kontroluje szerokość prawej strony z formularzem i tekstem
+      align-items: flex-start;
+      flex: 0 1 auto;
+    }
+  }
+
+  &__text {
+    // Mobilka
+    font-size: 1.6rem;
+    line-height: 160%;
+    margin-top: 1.6rem;
+    margin-bottom: 2.8rem;
+    text-align: center;
+    color: $primary-light;
+
+    // Komputer (od 1024px)
+    @media (min-width: 1024px) {
+      font-size: 2rem;
+      line-height: 140%;
+      margin-top: 0;
+      margin-bottom: 4rem;
+      text-align: left;
+      color: $secondary-light;
+    }
+  }
+  //   .section-heading__second{     color:$secondary-light;   }
+
+ 
+}

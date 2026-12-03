@@ -1,0 +1,109 @@
+@use "../../styles/variables" as *;
+
+.service {
+  display: flex;
+  width: 100%;
+
+  &__link {
+    display: flex;
+    text-decoration: none;
+    width: 100%;
+    
+    // --- STYL DLA TELEFONÓW (Układ poziomy) ---
+    flex-direction: row;
+    align-items: center;
+    background-color: $primary-light-20;
+    border-radius: 1.6rem;
+    overflow: hidden; // Krawędzie maskują zdjęcie bez border-radius
+    padding: 0; 
+    gap: 1.5rem;
+
+    // --- STYL DLA KOMPUTERÓW (Od 768px wzwyż - powrót do pionu) ---
+    @media (min-width: 768px) {
+      flex-direction: column;
+      align-items: center;
+      background-color: transparent;
+      border-radius: 0;
+      overflow: visible;
+      padding: 0;
+      gap: 2.6rem;
+      max-width: 26rem;
+      margin: 0 auto;
+    }
+  }
+
+  &__img {
+    // Na telefonie: 100px szerokości, 126px wysokości, bez border-radius
+    width: 12rem;
+    height: 12.6rem;
+    flex-shrink: 0;
+    border-radius: 0;
+    object-fit: cover; 
+    object-position: center; 
+
+    // Na komputerze wraca do pełnej szerokości karty i proporcji
+    @media (min-width: 768px) {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 250 / 242;
+      border-radius: 1.6rem;
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: left;
+    width: 100%;
+    
+    // Padding na telefonie: wertykalny 1.4rem, horyzontalny 1.6rem
+   // padding: 1.4rem 1.6rem;
+   padding-right: 1.6rem;
+
+    @media (min-width: 768px) {
+      text-align: center; // Wyśrodkowanie na komputerze
+      padding: 0; // Reset paddingu na desktopie
+      gap: 1.6rem;
+    }
+  }
+
+  &__subtitle-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2rem;
+
+    @media (min-width: 768px) {
+      justify-content: center;
+      margin-bottom: 0;
+    }
+  }
+
+  &__subtitle {
+    font-family: var(--font-bricolage), sans-serif;
+    font-size: 1.4rem;
+    font-weight: 300; 
+    color: $secondary;
+ 
+
+    @media (min-width: 768px) {
+      font-size: 1.6rem;
+      text-align: center;
+      
+ 
+    }
+  }
+
+  &__arrow {
+    width: 1.1rem;
+    height: 1.1rem;
+    object-fit: contain;
+
+    // Ukrywamy strzałkę na komputerach
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+}

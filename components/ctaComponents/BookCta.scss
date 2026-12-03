@@ -1,0 +1,47 @@
+@use "../../styles/variables" as *;
+
+.book-cta {
+  background-image: url('/olejek-recznik-do-masazu.jpg');
+  background-size: cover;
+  background-position: center 65%; // Przesunięcie zdjęcia w dół (wartość większa niż 50% / center)
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: end;
+  
+  // Margines górny: mobilka 3rem
+  margin-top: 3rem;
+  margin-bottom: 5.2rem; 
+  // Mobilka: padding wszedzie 2rem, border-radius 1.6rem
+  padding: 2rem;
+  border-radius: 1.6rem;
+
+  h2 {
+    max-width: 45rem;
+    text-align: right;
+    margin-bottom: 4rem; // Mobilka: mb 4rem
+
+    @media (min-width: 1024px) {
+      margin-bottom: 1.2rem; // Możesz dostosować na desktopie, jeśli potrzebujesz
+    }
+  }
+
+  // Desktop (od 1024px): padding 4rem (góra, dół, lewo) i 6.4rem z prawej, border-radius 2.4rem, mt 10rem
+  @media (min-width: 1024px) {
+    margin-top: 7.7rem;
+    margin-bottom: 7rem;
+    padding: 4rem 6.4rem 4rem 4rem;
+    border-radius: 2.4rem;
+  }
+
+  &__text {
+    font-size: 1.6rem; // Mobilka: 1.6rem
+    margin-bottom: 1.4rem;
+
+    @media (min-width: 1024px) {
+      font-size: 2rem; // Komp: 2rem
+      margin-bottom: 4rem;
+    }
+  }
+}

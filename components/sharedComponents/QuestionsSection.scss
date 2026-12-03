@@ -1,0 +1,141 @@
+@use "../../styles/variables" as *;
+
+.questions-section {
+  margin-bottom: 10rem;
+  margin-top: 5rem;
+
+  @media (min-width: 1024px) {
+    margin-bottom: 20rem;
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+
+    @media (min-width: 1024px) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8rem;
+    }
+  }
+
+  &__left {
+    width: 100%;
+
+    @media (min-width: 1024px) {
+      width: 40%;
+      position: sticky;
+      top: 11.5rem; // Zwiększony odstęp od góry (odklejony od nawigacji)
+      align-self: flex-start; // Wymagane dla sticky w flexboxie
+    }
+
+    h2 {
+      text-align: left;
+    }
+  }
+
+  &__text {
+    color: $secondary;
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 150%;
+    margin-top: 1.6rem;
+    text-align: left;
+
+    @media (min-width: 1024px) {
+      font-size: 1.6rem;
+      line-height: 160%;
+      margin-top: 2.6rem;
+    }
+  }
+
+  &__right {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width: 1024px) {
+      width: 55%;
+    }
+  }
+
+  &__item {
+    border-bottom: 0.1rem solid $primary-subtle;
+    padding: 1.2rem 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:first-child {
+      border-top: none;
+    }
+
+    @media (min-width: 1024px) {
+      padding: 3.2rem 1.6rem;
+    }
+  }
+
+  &__question-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  &__question {
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: $primary-dark;
+    font-weight: 400;
+    
+    // Telefon: fs 1.6rem
+    font-size: 1.6rem;
+
+    // Komputer: fs 2.4rem
+    @media (min-width: 1024px) {
+      font-size: 2.4rem;
+    }
+  }
+
+  &__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    user-select: none;
+
+    &--open {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__arrow-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+    object-fit: contain;
+
+    @media (min-width: 1024px) {
+      width: 3.2rem;
+      height: 3.2rem;
+    }
+  }
+
+  &__answer {
+    color: $secondary;
+    font-weight: 400;
+    
+    // Odstęp między pytaniem a odpowiedzią
+    margin-top: 1rem; // Telefon: 1rem
+
+    // Telefon: fs 1.4rem, lh 150%
+    font-size: 1.4rem;
+    line-height: 150%;
+
+    // Komputer: fs 2rem, lh 140%, mt 1.6rem
+    @media (min-width: 1024px) {
+      margin-top: 1.6rem; // Komputer: 1.6rem
+      font-size: 1.8rem;
+      line-height: 140%;
+    }
+  }
+}

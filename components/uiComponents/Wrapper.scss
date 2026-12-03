@@ -1,0 +1,12 @@
+@use "../../styles/variables" as *;
+
+.wrapper {
+  width: 90%;
+  max-width: 1350px;
+  margin: 0 auto;
+
+  &--margin{
+    margin-top: 3em;
+    margin-bottom: 3rem;
+  }
+}

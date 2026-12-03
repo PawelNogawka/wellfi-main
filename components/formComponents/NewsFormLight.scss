@@ -1,0 +1,81 @@
+@use "../../styles/variables" as *;
+
+.news-form-light {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 48rem;
+
+  &__group {
+    display: flex;
+    align-items: stretch;
+    background-color: #F4EFE7;
+    border-radius: 6rem;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  &__input {
+    flex: 1;
+    min-width: 0;
+    background-color: #F4EFE7;
+    border: none;
+    outline: none;
+    font-family: var(--font-bricolage), sans-serif;
+    font-size: 1.6rem;
+    color: $primary-dark;
+    padding-left: 1.6rem;
+    padding-right: 0.8rem;
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+
+    @media (min-width: 1024px) {
+      padding-left: 2.4rem;
+    }
+
+    &::placeholder {
+      font-family: 'Schibsted Grotesk', sans-serif;
+      color: $primary-dark-30;
+      font-size: 1.4rem;
+      line-height: 160%;
+      opacity: 1;
+
+      @media (min-width: 1024px) {
+        font-size: 1.6rem;
+      }
+    }
+  }
+
+  .btn {
+    border-radius: 6rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding-left: 2rem;
+    padding-right: 2rem;
+
+    @media (min-width: 1024px) {
+      padding-left: 3.2rem;
+      padding-right: 3.2rem;
+    }
+  }
+
+  &__error {
+    color: #ff6b6b;
+    font-size: 1.3rem;
+    margin-top: 0.8rem;
+    padding-left: 2.4rem;
+  }
+
+  &__success {
+    color: $secondary;
+    font-size: 1.3rem;
+    margin-top: 0.8rem;
+    padding-left: 2.4rem;
+  }
+}

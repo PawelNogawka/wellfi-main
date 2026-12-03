@@ -1,0 +1,142 @@
+@use "../../styles/variables" as *;
+
+.services-card {
+  border-radius: 1.6rem;
+  position: relative;
+  height: 272px; // Domyślna wysokość na mobilkach
+  overflow: hidden;
+  width: 100%;
+
+  @media (min-width: 768px) {
+    height: 47.5rem; // Przywrócona wysokość na desktopie
+  }
+
+  &__link {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1;
+  }
+
+  &__bottom {
+    padding: 2rem 2.4rem; 
+    display: flex;
+    align-items: flex-start; // Zmiana z center na flex-start przy kolumnie
+    justify-content: space-between; 
+    flex-direction: column; // Domyślnie kolumna również na mobile, co eliminuje zsuwanie się długich nazw
+    gap: 0.4rem; // Odstęp między kategorią a tytułem
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(52, 41, 36, 0.78); // Nieco ciemniejsze tło dla lepszej czytelności
+    z-index: 2;
+    transition: opacity 0.3s ease;
+
+    @media (min-width: 768px) {
+      padding: 3.2rem 2rem;
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+    }
+  }
+
+  &__background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(52, 41, 36, 0.88);
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1.6rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    padding: 4rem 3.2rem;
+
+    // Całkowite ukrycie/wyłączenie tła po najechaniu na urządzeniach mobilnych
+    @media (max-width: 767px) {
+      display: none !important;
+    }
+  }
+
+  &__category {
+    color: $primary-light-10;
+    line-height: 120%;
+    font-size: 1.5rem;
+    font-weight: 300;
+    text-align: left; 
+    font-family: var(--font-bricolage), sans-serif;
+
+    @media (min-width: 768px) {
+      margin-bottom: 1.2rem;
+      text-align: center;
+    }
+
+    &--background {
+      color: $primary-light-20;
+      margin-bottom: 4rem;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-size: 1.9rem; // Idealny rozmiar zapobiegający ucinaniu na małych ekranach
+    color: $primary-light-20;
+    font-weight: 500;
+    text-align: left; // Wyrównanie do lewej dla estetyki mobilnej
+    line-height: 125%;
+    font-family: var(--font-bricolage), sans-serif;
+    width: 100%;
+
+    @media (min-width: 768px) {
+      font-size: 2.4rem; 
+      text-align: center;
+      max-width: 80%;
+    }
+
+    &--background {
+      max-width: 90%;
+      text-align: center;
+    }
+  }
+
+  &__text {
+    font-family: var(--font-schibsted), sans-serif;
+    color: $primary-subtle;
+    font-size: 1.6rem;
+    line-height: 160%;
+    margin-bottom: 4rem;
+  }
+
+  // Efekt hover działa tylko od wersji desktopowej w górę
+  @media (min-width: 768px) {
+    &:hover {
+      .services-card__bottom {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .services-card__background {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+}

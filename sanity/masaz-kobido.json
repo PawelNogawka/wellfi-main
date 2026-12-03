@@ -1,0 +1,112 @@
+{
+  "_id": "masaz-kobido",
+  "_type": "service",
+  "title": "Masaż Kobido",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-kobido"
+  },
+  "subtitle": "Japoński masaż twarzy, szyi i karku, nazywany niechirurgicznym liftingiem. Twarz wygląda po nim na wypoczętą, a drobne zmarszczki są mniej widoczne.",
+  "shortDescription": "Masaż twarzy w japońskiej technice, który obejmuje też szyję, kark i dekolt. Rozluźnia mięśnie twarzy i poprawia owal. Odbywa się w mieszkaniu, domu, pensjonacie albo domku na wynajem.",
+  "duration": "60-75minut",
+  "schedule": "[Godziny dojazdu]",
+  "price": "od [X] zł",
+  "bookingButtonText": "Umów Masaż",
+  "aboutService": "Kobido pochodzi z Japonii i według legendy powstało w XV wieku. To jedna z najstarszych technik masażu twarzy. Składa się z pięciu etapów: od głębokiego rozluźnienia mięśni twarzy, przez masaż szyi i barków na olejku oraz drenaż limfatyczny, po intensywny lifting i akupresurę. Masaż jest wykonywany samymi dłońmi. Jest mocniejszy niż klasyczny masaż relaksacyjny, bo w etapie liftingu ruchy są intensywne.",
+  "whatToExpectTitle": "Etapy Masażu",
+  "steps": [
+    {
+      "_key": "step1",
+      "stepNumber": 1,
+      "title": "Masaż Tkanek Głębokich",
+      "description": "Głębokie rozluźnienie mięśni twarzy. Ten etap jest wykonywany na sucho, bez olejku."
+    },
+    {
+      "_key": "step2",
+      "stepNumber": 2,
+      "title": "Masaż Relaksacyjny",
+      "description": "Rozluźnienie mięśni szyi, barków i klatki piersiowej. Ten etap jest wykonywany na olejku."
+    },
+    {
+      "_key": "step3",
+      "stepNumber": 3,
+      "title": "Drenaż Limfatyczny",
+      "description": "Pobudzenie węzłów chłonnych i układu limfatycznego. Ma pomóc w usuwaniu obrzęków i zastojów limfy."
+    },
+    {
+      "_key": "step4",
+      "stepNumber": 4,
+      "title": "Lifting Twarzy",
+      "description": "Najbardziej charakterystyczny etap kobido, wykonywany intensywnie. Obejmuje oklepywanie, szczypanie, pociąganie i ugniatanie skóry. Działa na głębsze partie mięśni, wygładza zmarszczki i poprawia owal twarzy."
+    },
+    {
+      "_key": "step5",
+      "stepNumber": 5,
+      "title": "Akupresura",
+      "description": "Ucisk opuszkami palców na wybrane punkty na twarzy. Ten etap wycisza i kończy masaż."
+    }
+  ],
+  "forWhom": {
+    "title": "Dla Kogo",
+    "intro": "Ten masaż jest dla kogoś, kto:",
+    "items": [
+      "ma napiętą twarz, szczękę, szyję i kark, bo dużo czasu spędza przy ekranie,",
+      "chce, żeby twarz wyglądała na bardziej wypoczętą i świeższą,",
+      "szuka naturalnej metody na poprawę wyglądu skóry, bez zabiegów inwazyjnych,",
+      "lubi masaż twarzy i nie przeszkadzają mu mocniejsze ruchy."
+    ]
+  },
+  "benefits": [
+    "Zmniejsza napięcie twarzy, szyi, karku i dekoltu",
+    "Poprawia owal twarzy",
+    "Wygładza drobne zmarszczki mimiczne",
+    "Pomaga zmniejszyć obrzęki na twarzy",
+    "Poprawia wygląd i jędrność skóry",
+    "Działa relaksująco i odprężająco"
+  ],
+  "afterMassage": {
+    "title": "Po Masażu",
+    "text": "Twarz jest odprężona, a skóra wygląda świeżej. Efekt widać już po jednym masażu, ale najlepiej utrzymuje się przy regularnych wizytach."
+  },
+  "whenToSkip": {
+    "title": "Kiedy Lepiej Odpuścić",
+    "intro": "Masażu nie wykonuje się, jeśli:",
+    "items": [
+      "jest gorączka albo stan zapalny skóry,",
+      "trądzik jest w fazie zaostrzenia,",
+      "od wstrzyknięcia botoksu minęły mniej niż 2 tygodnie,",
+      "od wypełniacza, na przykład kwasu hialuronowego, minęły mniej niż 3 miesiące,",
+      "od zabiegu z użyciem nici liftingujących minęło mniej niż 6-9 miesięcy,",
+      "od usunięcia zęba minęły mniej niż 2 tygodnie,",
+      "od wszczepienia implantu zęba minęły mniej niż 2 miesiące,",
+      "jest choroba nowotworowa,",
+      "ciąża jest zagrożona,",
+      "ciśnienie tętnicze jest wysokie."
+    ],
+    "note": "Jeśli nie ma pewności, czy któreś z tych przeciwwskazań dotyczy Ciebie, lepiej powiedzieć o tym przy umawianiu terminu."
+  },
+  "faq": [
+    {
+      "_key": "faq1",
+      "question": "Co trzeba zrobić przed masażem?",
+      "answer": "Przed masażem trzeba zmyć makijaż z twarzy. Poza tym wystarczy wolne miejsce w pokoju i 1-2 duże własne ręczniki."
+    },
+    {
+      "_key": "faq2",
+      "question": "Czy kobido jest mocniejsze niż zwykły masaż?",
+      "answer": "Tak, szczególnie w etapie liftingu, w którym ruchy są intensywne. Jeśli coś jest nieprzyjemne, wystarczy o tym powiedzieć."
+    },
+    {
+      "_key": "faq3",
+      "question": "Jak często robić kobido?",
+      "answer": "Efekt widać już po jednym masażu, ale najlepiej utrzymuje się przy regularnych wizytach. Częstotliwość [X]."
+    },
+    {
+      "_key": "faq4",
+      "question": "Czy po botoksie albo wypełniaczach można zrobić kobido?",
+      "answer": "Dopiero po odczekaniu: około 2 tygodni po botoksie i około 3 miesięcy po wypełniaczach. Po nićach liftingujących trzeba odczekać 6-9 miesięcy."
+    }
+  ],
+  "seoTitle": "Masaż Kobido z Dojazdem | Podhale i Pieniny",
+  "seoDescription": "Masaż twarzy kobido z dojazdem do domu, apartamentu lub pensjonatu. Japońska technika masażu twarzy, szyi i karku. Nowy Targ, Łącko, Krościenko, Szczawnica."
+}

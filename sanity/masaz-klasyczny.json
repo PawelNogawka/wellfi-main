@@ -1,0 +1,61 @@
+{
+  "_type": "service",
+  "title": "Masaż relaksacyjny klasyczny",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-relaksacyjny-klasyczny"
+  },
+  "subtitle": "Klasyczny masaż relaksacyjny, który rozluźnia spięte mięśnie i pozwala odpocząć po stresującym dniu.",
+  "shortDescription": "Masaż relaksacyjny to zabieg nastawiony na rozluźnienie mięśni i ogólne odprężenie. Wykonuję go na całym ciele lub na wybranych partiach (np. plecach, karku i nogach), dojeżdżając z pełnym wyposażeniem do Twojego domu lub apartamentu.",
+  "duration": "60 / 90 minut",
+  "schedule": "Poniedziałek – Sobota, 10:00 – 19:00",
+  "price": "180 zł za sesję",
+  "bookingButtonText": "Zarezerwuj masaż klasyczny",
+  "aboutService": "Masaż relaksacyjny opiera się na klasycznych technikach – głaskaniu, rozcieraniu, ugniataniu i delikatnych wibracjach – wykonywanych w wolnym, spokojnym tempie. W przeciwieństwie do masażu leczniczego czy sportowego nie pracuję tu głęboko i mocno na punktach bólowych, lecz skupiam się na płynnym rozluźnieniu spiętych tkanek i pobudzeniu krążenia.\n\nZabieg wykonuję na neutralnym oleju pielęgnacyjnym, który zapewnia odpowiedni poślizg oraz nawilża skórę. Przed rozpoczęciem ustalamy zakres masażu – mogę opracować całe ciało albo skupić się wyłącznie na partiach, w których czujesz największe napięcie. Dojeżdżam pod wskazany adres z własnym stołem do masażu, ręcznikami i olejkami.",
+  "whatToExpectTitle": "Jak przebiega masaż?",
+  "steps": [
+    {
+      "_key": "step-1",
+      "stepNumber": 1,
+      "title": "Krótka rozmowa",
+      "description": "Ustalamy, na jakich partiach ciała mam się skupić, z jaką siłą pracować i czy masz jakieś przeciwwskazania."
+    },
+    {
+      "_key": "step-2",
+      "stepNumber": 2,
+      "title": "Rozgrzanie tkanek",
+      "description": "Zaczynam od powolnego głaskania i rozprowadzenia oleju, żeby rozgrzać skórę oraz przygotować mięśnie do dalszej pracy."
+    },
+    {
+      "_key": "step-3",
+      "stepNumber": 3,
+      "title": "Właściwy masaż",
+      "description": "Wykonuję spokojne rozcieranie i ugniatanie, które rozluźniają napięte mięśnie pleców, karku, ramion czy nóg."
+    },
+    {
+      "_key": "step-4",
+      "stepNumber": 4,
+      "title": "Wyciszenie",
+      "description": "Na koniec wracam do delikatnych, powolnych ruchów, które wyciszają organizm i kończą zabieg."
+    }
+  ],
+  "benefits": [
+    "Rozluźnienie spiętych i zmęczonych mięśni",
+    "Obniżenie poziomu stresu i ogólne odprężenie",
+    "Poprawa krążenia krwi i limfy",
+    "Lepsza jakość snu po wieczornym zabiegu",
+    "Nawilżenie i wygładzenie skóry"
+  ],
+  "faq": [
+    {
+      "_key": "faq-1",
+      "question": "Czy masaż relaksacyjny jest bolesny?",
+      "answer": "Nie. Zabieg ma być przyjemny i odprężający. Siłę nacisku zawsze ustalam z Tobą na początku i w trakcie masażu, tak aby nie powodowała dyskomfortu."
+    },
+    {
+      "_key": "faq-2",
+      "question": "Jak przygotować się do masażu?",
+      "answer": "Nie musisz się specjalnie przygotowywać – wystarczy wziąć prysznic, wygospodarować trochę wolnego miejsca w pokoju i nie jeść ciężkiego posiłku tuż przed zabiegiem. Wszystko, co potrzebne (stół, ręczniki i olejki), przywożę ze sobą."
+    }
+  ]
+}

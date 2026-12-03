@@ -1,0 +1,19 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_202_3245" fill="white">
+<path d="M24 48C24 34.7452 34.7452 24 48 24V24V24C48 37.2548 37.2548 48 24 48V48V48Z"/>
+</mask>
+<path d="M48 24V24C34.7452 24 24 34.7452 24 48V48V48C37.2548 48 48 37.2548 48 24V24Z" stroke-width="2.74286" stroke="#FFFCFA" mask="url(#stroke0_202_3245)"/>
+<mask id="stroke1_202_3245" fill="white">
+<path d="M24 0C24 13.2548 34.7452 24 48 24V24V24C48 10.7452 37.2548 0 24 0V0V0Z"/>
+</mask>
+<path d="M48 24V24C34.7452 24 24 13.2548 24 0V0V0C37.2548 0 48 10.7452 48 24V24Z" stroke-width="2.74286" stroke="#FFFCFA" mask="url(#stroke1_202_3245)"/>
+<mask id="stroke2_202_3245" fill="white">
+<path d="M24 48C24 34.7452 13.2548 24 0 24V24V24C0 37.2548 10.7452 48 24 48V48V48Z"/>
+</mask>
+<path d="M0 24V24C13.2548 24 24 34.7452 24 48V48V48C10.7452 48 0 37.2548 0 24V24Z" stroke-width="2.74286" stroke="#FFFCFA" mask="url(#stroke2_202_3245)"/>
+<mask id="stroke3_202_3245" fill="white">
+<path d="M24 0C24 13.2548 13.2548 24 0 24V24V24C0 10.7452 10.7452 0 24 0V0V0Z"/>
+</mask>
+<path d="M0 24V24C13.2548 24 24 13.2548 24 0V0V0C10.7452 0 0 10.7452 0 24V24Z" stroke-width="2.74286" stroke="#FFFCFA" mask="url(#stroke3_202_3245)"/>
+<path d="M47.3143 24C47.3143 36.8761 36.8761 47.3143 24 47.3143C11.1239 47.3143 0.685714 36.8761 0.685714 24C0.685714 11.1239 11.1239 0.685714 24 0.685714C36.8761 0.685714 47.3143 11.1239 47.3143 24Z" stroke-width="1.37143" stroke="#FFFCFA"/>
+</svg>

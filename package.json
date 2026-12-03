@@ -1,0 +1,40 @@
+{
+  "name": "wellfi",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@google/genai": "^2.30.0",
+    "@react-icons/all-files": "^4.1.0",
+    "@sanity/image-url": "^2.1.1",
+    "@sanity/vision": "^5.31.2",
+    "@vercel/analytics": "^2.0.1",
+    "html-react-parser": "^6.1.8",
+    "leaflet": "^1.9.4",
+    "moment": "^2.31.0",
+    "motion": "^14.3.0",
+    "next": "^16.4.2",
+    "next-sanity": "^13.4.0",
+    "react": "^19.3.1",
+    "react-countup": "^6.5.3",
+    "react-dom": "^19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "react-leaflet": "^5.0.0",
+    "react-loader-spinner": "^8.0.2",
+    "react-multi-carousel": "^2.8.6",
+    "react-toastify": "^11.1.0",
+    "resend": "^6.33.0",
+    "sanity": "^5.31.2",
+    "sass": "^1.105.2",
+    "styled-components": "^6.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.4.2"
+  }
+}

@@ -1,0 +1,102 @@
+
+{
+  "_id": "masaz-aromaterapeutyczny",
+  "_type": "service",
+  "title": "Masaż Aromaterapeutyczny",
+  "slug": {
+    "_type": "slug",
+    "current": "masaz-aromaterapeutyczny"
+  },
+  "subtitle": "Relaksujący masaż z wykorzystaniem naturalnych olejków eterycznych. Połączenie spokojnego dotyku, przyjemnych aromatów i chwili pełnej odprężenia.",
+  "shortDescription": "Masaż aromaterapeutyczny to doskonały sposób, aby zwolnić tempo, rozluźnić napięte mięśnie i oderwać się od codziennych obowiązków. Łączy techniki masażu relaksacyjnego z wykorzystaniem naturalnych olejków eterycznych, które nadają zabiegowi wyjątkowy zapach i przyjemny charakter. To czas, w którym możesz zadbać o swoje ciało, wyciszyć myśli i po prostu odpocząć. Masaż wykonujemy z dojazdem do domu lub apartamentu.",
+  "duration": "60 minut / 90 minut",
+  "schedule": "Poniedziałek – Niedziela, 8:00 – 22:00",
+  "price": "od 230 zł",
+  "bookingButtonText": "Zarezerwuj masaż",
+  "aboutService": "Masaż aromaterapeutyczny to wyjątkowy rytuał, który łączy techniki masażu relaksacyjnego z wykorzystaniem naturalnych olejków eterycznych rozpuszczonych w delikatnym oleju bazowym, takim jak olej ze słodkich migdałów, jojoba czy pestek winogron. Połączenie spokojnych, płynnych ruchów masażu z przyjemnymi aromatami pozwala stworzyć atmosferę sprzyjającą wyciszeniu i głębokiemu odprężeniu.\n\nPodczas zabiegu pracujemy z wybranymi partiami ciała lub wykonujemy masaż całego ciała, dostosowując jego przebieg do Twoich potrzeb i preferencji. Ciepły olejek zapewnia skórze odpowiedni poślizg, pozostawiając ją miękką, gładką i przyjemną w dotyku. Aromaty naturalnych olejków stanowią dodatkowy element relaksu, pomagając oderwać się od codziennego pośpiechu i skupić na chwili dla siebie.\n\nMożesz wybrać zapach, który najbardziej Ci odpowiada, a my zadbamy o spokojną atmosferę i komfort podczas całego zabiegu. Przyjeżdżamy bezpośrednio do Twojego domu lub apartamentu, przywożąc wszystko, co potrzebne do wykonania masażu. Nie musisz nigdzie wychodzić – wystarczy znaleźć chwilę dla siebie.",
+  "whatToExpectTitle": "Jak wygląda masaż?",
+"steps": [
+  {
+    "_key": "step1",
+    "stepNumber": 1,
+    "title": "Olejek lawendowy",
+    "description": "Działa silnie wyciszająco, pomaga złagodzić napięcie nerwowe i ułatwia zasypianie. Koi podrażnioną skórę oraz pomaga rozluźnić spięte mięśnie po stresującym dniu."
+  },
+  {
+    "_key": "step2",
+    "stepNumber": 2,
+    "title": "Olejek pomarańczowy",
+    "description": "Poprawia nastrój, dodaje pozytywnej energii i pomaga zmniejszyć uczucie niepokoju. Jest również wykorzystywany w pielęgnacji skóry, między innymi ze względu na właściwości antyseptyczne."
+  },
+  {
+    "_key": "step3",
+    "stepNumber": 3,
+    "title": "Olejek eukaliptusowy",
+    "description": "Przynosi uczucie świeżości i orzeźwienia. Ma intensywny aromat, który może ułatwiać odczuwanie swobodnego oddechu. Jest ceniony za swoje właściwości przeciwzapalne."
+  },
+  {
+    "_key": "step4",
+    "stepNumber": 4,
+    "title": "Olejek rozmarynowy",
+    "description": "Pobudza, rozgrzewa i pomaga zmniejszyć uczucie zmęczenia fizycznego oraz umysłowego. Jest ceniony podczas masażu, szczególnie po wysiłku fizycznym. Jego zapach może również sprzyjać koncentracji."
+  },
+  {
+    "_key": "step5",
+    "stepNumber": 5,
+    "title": "Olejek bergamotowy",
+    "description": "Pomaga się odprężyć i poprawia nastrój. Ma świeży, cytrusowy zapach z kwiatową nutą. Jest również wykorzystywany w pielęgnacji skóry."
+  },
+  {
+    "_key": "step6",
+    "stepNumber": 6,
+    "title": "Olejek miętowy",
+    "description": "Daje przyjemne uczucie chłodu, odświeża i dodaje energii. "
+  },
+  {
+    "_key": "step7",
+    "stepNumber": 7,
+    "title": "Olejek sosnowy",
+    "description": "Ma świeży, leśny zapach. Daje uczucie odświeżenia i jest ceniony za swój rozgrzewający aromat."
+  }
+],
+
+  "benefits": [
+    "Pomaga osiągnąć głębokie odprężenie i wyciszyć gonitwę myśli",
+    "Sprzyja redukcji napięcia nerwowego i poprawie samopoczucia",
+    "Pomaga rozluźnić napięte mięśnie, szczególnie w okolicach karku, pleców i barków",
+    "Sprzyja wieczornemu wyciszeniu i przygotowaniu organizmu do odpoczynku",
+    "Pobudza krążenie i wspiera naturalne procesy zachodzące w organizmie",
+    "Naturalne oleje pozostawiają skórę miękką, gładką i przyjemną w dotyku",
+    "Pozwala oderwać się od codziennego stresu i poświęcić czas wyłącznie sobie",
+    "Łączy przyjemność relaksacyjnego masażu z wyjątkowymi aromatami naturalnych olejków eterycznych"
+  ],
+  "faq": [
+    {
+      "_key": "faq1",
+      "question": "Czy mogę wybrać zapach olejku?",
+      "answer": "Tak, oczywiście. Przed masażem możesz wybrać zapach, który najbardziej Ci odpowiada. Do wyboru są między innymi aromaty lawendowe, cytrusowe i drzewne. Jeśli nie masz pewności, który wybrać, chętnie pomożemy Ci podjąć decyzję."
+    },
+    {
+      "_key": "faq2",
+      "question": "Jak przygotować się do masażu?",
+      "answer": "Nie musisz specjalnie przygotowywać się do zabiegu. Warto zadbać o wygodny strój i zapewnić sobie spokojną przestrzeń, w której będziesz mógł lub mogła się zrelaksować. Wszystko, co potrzebne do masażu, przywozimy ze sobą – profesjonalny stół, ręczniki, olejki i niezbędne akcesoria. Potrzebujemy jedynie trochę wolnego miejsca w pokoju. Dobrze jest również unikać obfitego posiłku bezpośrednio przed masażem."
+    },
+    {
+      "_key": "faq3",
+      "question": "Czy masaż obejmuje całe ciało?",
+      "answer": "Masaż może obejmować całe ciało lub tylko wybrane partie, w zależności od Twoich potrzeb i preferencji. Możemy skupić się na przykład na plecach i nogach, karku, barkach lub innych obszarach, które wymagają szczególnej uwagi. Zakres masażu ustalamy wspólnie przed rozpoczęciem zabiegu."
+    },
+    {
+      "_key": "faq4",
+      "question": "Czy muszę przygotować coś przed przyjazdem masażysty?",
+      "answer": "Nie, wszystkie niezbędne akcesoria przywozimy ze sobą. Zapewniamy profesjonalny stół do masażu, ręczniki, olejki i sprzęt potrzebny do przygotowania stanowiska. Wystarczy, że zapewnisz nam trochę wolnego miejsca w pokoju."
+    },
+    {
+      "_key": "faq5",
+      "question": "Czy masaż jest odpowiedni dla osób z wrażliwą skórą?",
+      "answer": "Jeśli masz wrażliwą skórę lub skłonność do alergii, poinformuj nas o tym przed zabiegiem. Dobierzemy odpowiedni olej bazowy, a w razie potrzeby zrezygnujemy z dodatku olejków eterycznych. W przypadku znanych alergii lub podrażnień zawsze warto wcześniej skonsultować możliwość wykonania masażu."
+    }
+  ],
+  "seoTitle": "Masaż Aromaterapeutyczny z Dojazdem | Podhale i Pieniny",
+  "seoDescription": "Masaż aromaterapeutyczny z dojazdem do domu i apartamentu. Relaksacyjny masaż z naturalnymi olejkami eterycznymi. Wybierz aromat, odpręż się i zarezerwuj termin."
+}

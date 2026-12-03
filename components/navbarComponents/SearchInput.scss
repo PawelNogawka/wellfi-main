@@ -1,0 +1,32 @@
+@use "../../styles/variables" as *;
+
+.search-input {
+  position: relative;
+  &__input {
+    border: 0;
+    padding: 1rem 1.4rem;
+    border-radius:4rem;
+    border: 0.1rem solid rgba(34, 34, 34, 0.75); /* Kolor #222 w rgba z opacity 15% */
+    outline: 0;
+    width: 20rem;
+    &:focus {
+      outline: 0;
+      box-shadow:
+        0px 1px 4px #000,
+        /* Cień wokół inputa */ 0px 0px 0px 3px $main; /* Bardzo cienki cień na zewnątrz */
+    }
+  }
+
+  &__btn {
+    position: absolute;
+    right: .6rem;
+    top: 50%;
+    padding: 0.4rem;
+    transform: translateY(-45%);
+
+    svg {
+      font-size: 2rem;
+      color:rgba(34, 34, 34, 0.75)
+    }
+  }
+}

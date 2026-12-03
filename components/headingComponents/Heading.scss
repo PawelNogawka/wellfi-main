@@ -1,0 +1,45 @@
+@use "../../styles/variables" as *;
+
+.heading {
+  font-weight: 500; // medium
+  line-height: 120%;
+  font-size: 5.6rem; // domyślny rozmiar mobilny
+    font-family: var(--font-bricolage), sans-serif;
+
+  // Warianty rozmiarów (desktop vs mobile)
+  &--big {
+    font-size: 5.6rem;
+
+    @media (min-width: 768px) {
+      font-size: 7.4rem;
+    }
+  }
+
+  &--small {
+    font-size: 5.6rem;
+
+    @media (min-width: 768px) {
+      font-size: 6rem;
+    }
+  }
+
+  // Wariant czarny
+  &--black {
+    .heading__first {
+      color: $secondary; // #342924
+    }
+    .heading__second {
+      color: $primary-dark; // #413832
+    }
+  }
+
+  // Wariant biały
+  &--white {
+    .heading__first {
+      color: $secondary-light; // #EEDBCE
+    }
+    .heading__second {
+      color: $primary-light; // #FFFCFA
+    }
+  }
+}

@@ -1,0 +1,14 @@
+@use "../../styles/variables" as *;
+
+.textHeading {
+  font-family: var(--font-bricolage), sans-serif;
+  font-weight: 500; // Dobierz wagę, jeśli potrzebujesz konkretnej (np. 500 lub 600)
+  color: $primary-dark;
+  font-size: 2rem;       // Rozmiar na telefonach
+  line-height: 120%;     // Line-height 120%
+
+  // Rozmiar na komputerach (od 768px w górę)
+  @media (min-width: 768px) {
+    font-size: 2.4rem;
+  }
+}

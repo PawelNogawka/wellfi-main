@@ -1,0 +1,109 @@
+@use "../../styles/variables" as *;
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.3rem;
+
+  @media (min-width: 768px) {
+    align-items: inherit; 
+    gap:2.4rem;
+  }
+
+  &--with-margin {
+    margin-bottom: 5rem;
+
+    @media (min-width: 768px) {
+      margin-bottom: 12rem;
+    }
+  }
+
+  // Tag z dynamicznym pozycjonowaniem (wycentrowany na mobile, dziedziczy na desktopie)
+  &__tag {
+    display: inline-block;
+    width: max-content;
+    border: 0.1rem solid $secondary-light;
+    border-radius: 4rem;
+    font-family: var(--font-bricolage), sans-serif;
+    font-weight: 300;
+    font-size: 1.6rem;
+    color: $secondary;
+    padding: 1rem 1.8rem;
+    margin-bottom: 0.5rem;
+    
+    align-self: center; // Wyśrodkowanie na telefonach
+
+    @media (min-width: 768px) {
+      align-self: inherit; // Dziedziczy wyrównanie kontenera na desktopie
+    }
+  }
+
+  h2 {
+    font-family: var(--font-bricolage), sans-serif;
+    font-weight: 500;
+    line-height: 120%;
+    font-size: 3.2rem;
+    text-align: center;
+    width: 100%;
+
+    @media (min-width: 768px) {
+      font-size: 5.6rem;
+      text-align: inherit;
+    }
+  }
+
+  &__first,
+  &__second {
+    display: inline;
+  }
+
+  &__second {
+   // margin-left: 0.8rem;
+  }
+
+  &__subtitle {
+    font-family: var(--font-schibsted), sans-serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 150%;
+    text-align: center;
+
+    @media (min-width: 768px) {
+      font-size: 1.6rem;
+      line-height: normal;
+      text-align: inherit;
+    }
+  }
+
+  // Motyw CIEMNY (dark)
+  &--dark {
+    .section-heading__first {
+      color: $primary-dark; 
+    }
+    .section-heading__second {
+      color: $secondary; 
+    }
+    .section-heading__subtitle {
+      color: $secondary; 
+    }
+  }
+
+  // Motyw BIAŁY (white)
+  &--white {
+    .section-heading__tag {
+      border-color: $secondary-light;
+      color: $primary-light; 
+    }
+
+    .section-heading__first {
+      color: $secondary-light; 
+    }
+    .section-heading__second {
+      color: $primary-light; 
+    }
+    .section-heading__subtitle {
+      color: $primary-light-10; 
+    }
+  }
+}

@@ -1,0 +1,71 @@
+@use "../../styles/variables" as *;
+
+.service-hero {
+  padding-top: 10rem;
+  padding-bottom: 5rem;
+
+  @media (min-width: 1024px) {
+    padding-top: 18.5rem;
+    padding-bottom: 10rem;
+  }
+
+  h1 {
+    font-size: 4.8rem;
+
+    @media (min-width: 1024px) {
+      font-size: 6rem;
+    }
+  }
+
+  &__localization {
+    padding-bottom: 4rem;
+    
+    a,
+    span {
+      font-family: var(--font-bricolage), sans-serif;
+      color: $secondary;
+    }
+
+    .service-hero__current {
+      color: $primary-dark;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__subtitle {
+    margin-top: 1.6rem;
+    color: $secondary;
+    margin-bottom: 3.2rem; // Zmniejszony odstęp do zdjęcia na mobile
+    line-height: 160%;
+    text-align: center;
+
+    @media (min-width: 1024px) {
+      margin-bottom: 8rem; // Zmniejszony odstęp z 8rem na 3.2rem na kompach
+    }
+  }
+
+  // Wrapper kontroluje rozmiar kontenera dla <Image fill />
+  &__image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 22rem; // Wysokość na mobilce
+    border-radius: 1.6rem;
+    overflow: hidden;
+
+    @media (min-width: 1024px) {
+      height: 58rem; // Obniżona wysokość na kompach
+      border-radius: 2.4rem;
+    }
+  }
+
+  &__image {
+    object-fit: cover; // Zapobiega zniekształceniu zdjęcia przy dopasowywaniu
+  }
+}

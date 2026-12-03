@@ -1,0 +1,130 @@
+@use "../../styles/variables" as *;
+
+.counter-section {
+    // --- Padding 5rem na mobilkach, 10rem na desktopie ---
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+
+    @media (min-width: 1024px) {
+        padding-top: 10rem;
+        padding-bottom: 10rem;
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column; // Domyślnie na mobile jeden pod drugim
+        align-items: flex-start; // Zapewnia przyklejenie do lewej strony
+        gap: 4rem;
+
+        @media (min-width: 1024px) {
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 0;
+        }
+    }
+
+    &__text {
+     //   display: flex;
+      //  flex-direction: column;
+      //  align-items: flex-start; // Dociśnięcie tekstu i h2 do lewej
+        font-size: 1.6rem; // Mobilny rozmiar tekstu
+        line-height: 160%;
+        max-width: 40rem;
+        margin-bottom: 1.5rem;
+
+        @media (min-width: 1024px) {
+            margin-bottom: 0;
+            line-height: 140%;
+        }
+
+        h2 {
+            margin-bottom: 3rem; // Mobilny margin-bottom dla h2
+            text-align: left;
+
+            @media (min-width: 1024px) {
+                margin-bottom: 8rem;
+            }
+        }
+    }
+
+    &__bold {
+        color: $primary-dark;
+        font-size: 1.6rem; // Mobilny rozmiar pogrubionego tekstu
+        font-weight: 600;
+
+        @media (min-width: 1024px) {
+            font-size: 2rem;
+        }
+    }
+
+    // --- KAFELKI W TWOJEJ ORYGINALNEJ POSTACI (NIEZMIENIONE) ---
+    &__counter {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4rem;
+
+        @media (min-width: 1024px) {
+            gap: 10rem;
+        }
+    }
+
+    &__counter-left {
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+
+        @media (min-width: 1024px) {
+            gap: 10rem;
+        }
+    }
+
+    &__counter-right {
+        display: flex;
+        gap: 4rem;
+        flex-direction: column;
+
+        @media (min-width: 1024px) {
+            gap: 10rem;
+        }
+    }
+
+    &__tile {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__number {
+        font-family: 'Bricolage Grotesque', sans-serif;
+        font-weight: 500; // Mobilna waga czcionki
+        color: $primary-dark;
+        font-size: 4.8rem; // Mobilny rozmiar numeru
+        line-height: 120%;
+        margin-bottom: 0.4rem;
+
+        @media (min-width: 1024px) {
+            font-weight: 700;
+            font-size: 6rem;
+            margin-bottom: 0;
+        }
+    }
+
+    &__span {
+        color: $secondary;
+        line-height: 120%;
+        font-size: 1.6rem; // Mobilny rozmiar opisu (span)
+
+        @media (min-width: 1024px) {
+            font-size: 2rem;
+        }
+    }
+
+    // --- UKŁAD TEKSTU DLA DESKTOPU ---
+    @media (min-width: 1024px) {
+        &__text {
+            font-size: 2rem;
+        }
+        &__bold {
+            font-size: 2rem;
+        }
+    }
+}
