@@ -2,8 +2,9 @@ import React from "react";
 import Wrapper from "../uiComponents/Wrapper";
 import Image from "next/image";
 import Link from "next/link";
+import FooterYear from "./FooterYear";
 
-import './Footer.scss';
+import "./Footer.scss";
 
 const Footer = ({ dark = false }) => {
   // Wybór przyrostka dla ikonek w zależności od wariantu
@@ -20,7 +21,7 @@ const Footer = ({ dark = false }) => {
               <Link href="/" className="footer__logo">
                 <Image
                   className="footer__logo-img"
-                  src={`/primary-subtle-logo.svg`}
+                  src="/primary-subtle-logo.svg"
                   width={56}
                   height={56}
                   alt="Wellfi Logo"
@@ -148,9 +149,7 @@ const Footer = ({ dark = false }) => {
 
           {/* Dolny pasek: Copyright i polityka */}
           <div className="footer__bottom">
-            <span className="footer__bottom-copyright">
-              Copyright © {new Date().getFullYear()} Wellfi. Wszelkie prawa zastrzeżone.
-            </span>
+            <FooterYear />
             <nav className="footer__bottom-nav">
               <ul className="footer__bottom-list">
                 <li className="footer__bottom-item">
