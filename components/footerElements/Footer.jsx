@@ -2,7 +2,6 @@ import React from "react";
 import Wrapper from "../uiComponents/Wrapper";
 import Image from "next/image";
 import Link from "next/link";
-import FooterYear from "./FooterYear";
 
 import "./Footer.scss";
 
@@ -149,7 +148,9 @@ const Footer = ({ dark = false }) => {
 
           {/* Dolny pasek: Copyright i polityka */}
           <div className="footer__bottom">
-            <FooterYear />
+            <span className="footer__bottom-copyright">
+              Copyright © 2026 Wellfi. Wszelkie prawa zastrzeżone.
+            </span>
             <nav className="footer__bottom-nav">
               <ul className="footer__bottom-list">
                 <li className="footer__bottom-item">
