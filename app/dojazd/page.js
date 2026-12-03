@@ -1,10 +1,7 @@
 import React from "react";
-import { client } from "@/sanity/lib/client";
-import { defineQuery } from "next-sanity";
 
 import CommuteBanner from "@/components/locationComponents/CommuteBanner";
 import LocationsSection from "@/components/locationComponents/LocationSection";
-import ServicesSection from "@/components/servicesComponents/ServicesSection";
 import ValuesSection from "@/components/sharedComponents/ValuesSection";
 import BookCta from "@/components/ctaComponents/BookCta";
 import FAQ from "@/components/sharedComponents/FAQ";
@@ -30,15 +27,6 @@ export const metadata = {
     follow: true,
   },
 };
-
-// Zapytanie GROQ do pobrania kart usług z Sanity
-const SERVICES_QUERY = defineQuery(`*[_type == "servicesCard"]{
-  _id,
-  title,
-  "subtitle": category,
-  "imgSrc": image.asset->url,
-  "link": "/oferta/" + slug.current
-}`);
 
 // Pytania i odpowiedzi na podstronę o dojeździe
 const commuteFaqData = [
@@ -71,23 +59,19 @@ const commuteFaqData = [
     question: "Jakie warunki trzeba zapewnić w pomieszczeniu?",
     answer: "Miejsce, w którym zmieści się składany stół (około 2 x 1 metra).",
   },
-   {
+  {
     question: "W jakich godzinach jest dojazd?",
     answer:
       "Od poniedziałku do piątku w godzinach 10:00-21:00, w soboty 10:00-20:00. Niedziele do uzgodnienia.",
   },
 ];
 
-export default async function Page() {
-  // Pobranie usług z Sanity
-  const servicesData = await client.fetch(SERVICES_QUERY);
-
+export default function Page() {
   return (
     <main>
       <CommuteBanner />
       <LocationsSection />
       <ValuesSection />
-      <ServicesSection services={servicesData} />
       <FAQ
         faqData={commuteFaqData}
         firstHeading="Pytania o"
